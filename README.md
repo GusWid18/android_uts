@@ -1,16 +1,44 @@
-# uts_android
+# UTS Mobile Programming - Flutter Login App
 
-A new Flutter project.
+Aplikasi Flutter sederhana untuk UTS mata kuliah Mobile Programming INSTIKI.
 
-## Getting Started
+## Fitur
+- Login dengan validasi email dan password
+- Halaman Dashboard setelah login berhasil
+- Halaman Lupa Password dengan form reset email
+- Navigasi antar halaman menggunakan Navigator
 
-This project is a starting point for a Flutter application.
+## Akun untuk Login
+| Email | Password |
+|-------|----------|
+| admin@gmail.com | 123456 |
 
-A few resources to get you started if this is your first Flutter project:
+## Cara Menjalankan
+1. Clone repo ini
+2. Buka terminal, masuk ke folder project
+3. Jalankan perintah berikut:
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+flutter pub get
+flutter run
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Struktur Project
+lib/
+├── main.dart
+└── screens/
+    ├── halaman_login.dart
+    ├── dashboard_utama.dart
+    └── lupa_PW.dart
+
+## Teknologi yang Digunakan
+- Flutter & Dart
+- StatefulWidget & StatelessWidget
+- Navigator untuk navigasi antar halaman
+- TextEditingController untuk input form
+- ScaffoldMessenger untuk notifikasi SnackBar
+
+## Developer
+- Nama: Guswid
+- NIM: 2401010122
+- Mata Kuliah: Mobile Programming
+- Dosen: Ir. Ahmad Asroni, S.Kom., M.Kom.
+- Kampus: INSTIKI
